@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="sk">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>City Culture · Mapa</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+    <!-- Routing (OSRM) -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet-routing-machine@latest/dist/leaflet-routing-machine.css" />
+    <script src="https://unpkg.com/leaflet-routing-machine@latest/dist/leaflet-routing-machine.min.js" defer></script>
+    <!-- MarkerCluster -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" />
+    <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js" defer></script>
+
+    <link rel="stylesheet" href="./css/variables.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <script type="module" src="./js/map.js" defer></script>
+</head>
+<body class="page">
+<header class="header">
+    <div class="header__brand">City Culture</div>
+    <nav class="nav">
+        <a class="nav__link" href="index.html">Domov</a>
+        <a class="nav__link nav__link--active" href="map.html">Mapa</a>
+    </nav>
+</header>
+<main class="main">
+    <h1 class="section-title">Mapa podujatí</h1>
+    <div id="map" class="map__canvas" role="application" aria-label="Interaktívna mapa"></div>
+
+    <div class="map__panel">
+        <div class="map__panel-row">
+            <input id="mapSearch" class="filters__control" type="search" placeholder="Hľadať podľa názvu/miesta..." />
+            <div class="map__panel-actions">
+                <button id="selectAll" class="btn" type="button">Vybrať všetko</button>
+                <button id="clearAll" class="btn" type="button">Vyčistiť</button>
+                <button id="buildRoute" class="btn" type="button" aria-live="polite" disabled>Trasa (0)</button>
+                <button id="shareLink" class="btn" type="button" title="Skopírovať odkaz">Zdieľať</button>
+                <button id="exportRoute" class="btn" type="button" title="Uložiť výber do JSON">Export</button>
+                <button id="importRoute" class="btn" type="button" title="Načítať výber z JSON">Import</button>
+                <input id="importFile" type="file" accept="application/json" hidden />
+            </div>
+        </div>
+
+        <div class="map__panel-row">
+            <input id="startSearch" class="filters__control" type="search" placeholder="Adresa alebo miesto (napr. Hlavná 1, Bratislava)..." />
+            <div class="map__panel-actions">
+                <button id="startSearchBtn" class="btn" type="button" title="Vyhľadať adresu">Nájsť</button>
+                <button id="startByClick" class="btn" type="button" title="Kliknutím na mapu">Bod kliknutím</button>
+                <button id="startClear" class="btn" type="button" title="Zmazať bod">Zmazať bod</button>
+                <button id="buildRouteFromStart" class="btn" type="button" disabled>Trasa: môj bod → akcia</button>
+            </div>
+        </div>
+
+        <div id="startStatus" class="map__legend" aria-live="polite"></div>
+        <div class="map__list" id="mapList" aria-label="Zoznam podujatí pre výber trasy" role="listbox"></div>
+        <div class="map__legend" id="mapLegend"></div>
+
+    </div>
+</main>
+<footer class="footer">© <span id="year"></span> City Culture</footer>
+</body>
+</html>

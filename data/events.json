@@ -1,0 +1,213 @@
+{
+  "version": 15,
+  "events": [
+    {
+      "id": "sf-sibelius-debussy-stravinsky-2025-12-04",
+      "title": "Sibelius – Debussy – Stravinskij (Slovenská filharmónia)",
+      "type": "koncert",
+      "date": "2025-12-04",
+      "time": "19:00",
+      "place": "Reduta, Nám. Eugena Suchoňa 1",
+      "coords": [
+        48.141409,
+        17.10976
+      ],
+      "short": "Abonentný koncert Slovenskej filharmónie s dielami Sibeliusa, Debussyho a Stravinského.",
+      "image": "./assets/img/event1.jpg",
+      "url": "https://www.filharmonia.sk/a02-2025",
+      "long": "Program večera: Sibelius – Labuť z Tuonely a Koncert pre husle d mol op. 47 s koncertným majstrom Tiborom Kováčom; Debussy – Prelúdium k faunovmu popoludniu; Stravinskij – suita z baletu Vták Ohnivák (1919). Diriguje Rémy Ballot.",
+      "organizer": "Slovenská filharmónia",
+      "price": "22 € / 18 €",
+      "tags": [
+        "klasika",
+        "filharmónia",
+        "husľový koncert"
+      ]
+    },
+    {
+      "id": "bhs-vianocny-koncert-2025-12-06",
+      "title": "Bratislava Hot Serenaders – Vianočný koncert",
+      "type": "koncert",
+      "date": "2025-12-06",
+      "time": "19:00",
+      "place": "Dom kultúry Ružinov, Ružinovská 28",
+      "coords": [
+        48.156353,
+        17.164764
+      ],
+      "short": "Tradičný vianočný koncert orchestra Bratislava Hot Serenaders v DK Ružinov.",
+      "image": "./assets/img/event2.jpg",
+      "url": "https://www.serenaders.sk/",
+      "long": "Swingový orchester Bratislava Hot Serenaders prinesie do DK Ružinov atmosféru 20. a 30. rokov – autentický hot jazz so ženským vokálnym triom Serenaders Sisters.",
+      "organizer": "Bratislava Hot Serenaders",
+      "tags": [
+        "swing",
+        "hot jazz",
+        "Vianoce"
+      ]
+    },
+    {
+      "id": "imt-smile-vianocna-bratislava-2025-12-11",
+      "title": "IMT Smile – Best Of – Vianočná Bratislava",
+      "type": "koncert",
+      "date": "2025-12-11",
+      "time": "19:00",
+      "place": "Incheba – Expo Aréna (Hala C)",
+      "coords": [48.136171, 17.10128],
+      "short": "Špeciálny predvianočný koncert populárnej skupiny v hale C Incheby.",
+      "long": "Večerný program mapuje najväčšie hity kapely v sviatočnej atmosfére. Zaznejú skladby z rôznych období v energických koncertných verziách a s priestorom na spoločné spievanie s publikom. Očakávajte moderné svetlo, vizuály a pohodovú vianočnú náladu. Miesta sedenie/státie podľa sektora; odporúčame prísť skôr kvôli kontrole vstupov. Vstupenky a praktické informácie nájdete na stránke predajcu.",
+      "image": "./assets/img/event3.jpg",
+      "url": "https://www.ticketportal.sk/"
+    },
+    {
+      "id": "snd-luskacik-2025-12-12-18",
+      "title": "P. I. Čajkovskij: Luskáčik (Balet SND)",
+      "type": "divadlo",
+      "date": "2025-12-12",
+      "time": "18:00",
+      "place": "Nová budova SND – Sála opery a baletu, Pribinova 17",
+      "coords": [48.141485, 17.123478],
+      "short": "Klasický vianočný balet v novej budove Slovenského národného divadla.",
+      "long": "Najznámejší vianočný balet podľa rozprávky E. T. A. Hoffmanna rozpráva príbeh Kláry, ktorá sa počas Štedrého večera ocitne v čarovnom svete hračiek a snehu. Hudba P. I. Čajkovského a bohatá javisková výprava prinášajú veľkolepé zborové scény aj lyrické sóla. Predstavenie je vhodné pre rodiny s deťmi a sviatočných romantikov; súčasťou býva prestávka a orientačné trvanie cca 2 hodiny. Prosíme prísť včas, po začiatku je vstup do hľadiska obmedzený.",
+      "image": "./assets/img/event4.jpg",
+      "url": "https://snd.sk/"
+    },
+    {
+      "id": "danubiana-ivan-pavle-2025-12-09",
+      "title": "Ivan Pavle: Wandering through the Labyrinth (Danubiana)",
+      "type": "vystava",
+      "date": "2025-12-09",
+      "time": "10:00",
+      "place": "Danubiana Meulensteen Art Museum",
+      "coords": [48.035275, 17.23155],
+      "short": "Nová výstava známeho slovenského maliara v Danubiane.",
+      "long": "Výstava predstavuje výber obrazov, kresieb a objektov, v ktorých autor rozvíja motív labyrintu ako priestor hľadania, spomienok a osobných mýtov. Expresívna maľba, výrazná kresba a striedanie materiálov vytvárajú silnú atmosféru medzi figúrou a symbolom. Danubiana ponúka výnimočné prostredie pri Dunaji; k dispozícii je aj sprievodný text a múzejný obchod. Vstupenky zakúpite na mieste alebo online; posledný vstup je spravidla krátko pred záverečnou.",
+      "image": "./assets/img/event5.jpg",
+      "url": "https://danubiana.sk/"
+    },
+    {
+      "id": "festival-advent-choral-2025-12-04",
+      "title": "Medzinárodný festival adventnej a vianočnej hudby (Bratislava)",
+      "type": "festival",
+      "date": "2025-12-04",
+      "time": "10:00",
+      "place": "Zrkadlová sieň Primaciálneho paláca a centrum mesta",
+      "coords": [48.143974, 17.109661],
+      "short": "Zborový festival v historickom centre Bratislavy (4.–7. 12.).",
+      "long": "Stretnutie speváckych zborov a komorných ansámblov so zameraním na adventný a vianočný repertoár. Popri koncertoch v Zrkadlovej sieni sa konajú aj vystúpenia v uliciach a chrámoch Starého Mesta. Súčasťou býva prehliadka s odbornou porotou i nesúťažné koncerty; vybrané podujatia sú bezplatné, na galavečer je spravidla potrebná vstupenka. Festival vytvára príjemnú atmosféru zimného centra a ponúka priestor na objavenie domácich aj zahraničných zborov.",
+      "image": "./assets/img/event6.jpg",
+      "url": "https://choral-music.sk/"
+    },
+
+    {
+      "id": "snd-romeo-a-julia-premiera-2025-11-22",
+      "title": "Romeo a Júlia (Balet SND) – premiéra",
+      "type": "divadlo",
+      "date": "2025-11-22",
+      "time": "19:00",
+      "place": "Nová budova SND – Sála opery a baletu, Pribinova 17",
+      "coords": [
+        48.141485,
+        17.123478
+      ],
+      "short": "Shakespearov príbeh v epickom balete na hudbu Sergeja Prokofieva.",
+      "image": "./assets/img/event7.jpg",
+      "url": "https://snd.sk/inscenacia/4341/romeo-a-julia",
+      "long": "Nová inscenácia SND prináša nadčasový príbeh milencov z Verony v choreografii na hudbu S. Prokofieva. Premiéra prebehne v dňoch 22. a 23. 11. 2025 v novej budove SND.",
+      "organizer": "Slovenské národné divadlo",
+      "tags": [
+        "balet",
+        "SND",
+        "Prokofiev"
+      ]
+    },
+    {
+      "id": "gmb-dym-a-zrkadla-vernisaz-2025-11-19",
+      "title": "Vernisáž: Dym a zrkadlá (GMB – Pálffyho palác)",
+      "type": "vystava",
+      "date": "2025-11-19",
+      "time": "18:00",
+      "place": "GMB – Pálffyho palác, Panská 19",
+      "coords": [
+        48.1421827946172,
+        17.107120902358815
+      ],
+      "short": "Otvorenie výstavy v Galérii mesta Bratislavy so sprievodným programom.",
+      "image": "./assets/img/event8.jpg",
+      "url": "https://www.gmb.sk/detail/spojena-vernisaz",
+      "long": "Slávnostné otvorenie výstavy Dym a zrkadlá (kurátorka Mira Keratová) s hudobným a performatívnym programom v Pálffyho paláci GMB.",
+      "organizer": "Galéria mesta Bratislavy",
+      "tags": [
+        "vernisáž",
+        "súčasné umenie",
+        "GMB"
+      ]
+    },
+    {
+      "id": "bratislavske-vianoce-otvorenie-2025-11-27",
+      "title": "Bratislavské Vianoce 2025 – otvorenie trhov",
+      "type": "festival",
+      "date": "2025-11-27",
+      "time": "",
+      "place": "Hlavné a Františkánske námestie",
+      "coords": [
+        48.1435,
+        17.1083
+      ],
+      "short": "Začiatok mestských vianočných trhov v centre Bratislavy (27. 11. 2025 – 6. 1. 2026).",
+      "image": "./assets/img/event9.jpg",
+      "url": "https://bratislavskevianoce.sk/o-vianociach/",
+      "long": "Slávnostné otvorenie Bratislavských Vianoc – stánky s tradičnými jedlami, remeselnými výrobkami a sprievodný program na Hlavnom a Františkánskom námestí. Trhy potrvajú do 6. januára 2026.",
+      "organizer": "Hlavné mesto SR Bratislava",
+      "tags": [
+        "trhy",
+        "Vianoce",
+        "mesto"
+      ]
+    },
+    {
+      "id": "staromestske-vianocne-trhy-otvorenie-2025-11-27",
+      "title": "Staromestské vianočné trhy – otvorenie",
+      "type": "festival",
+      "date": "2025-11-27",
+      "time": "",
+      "place": "Hviezdoslavovo námestie",
+      "coords": [
+        48.1424,
+        17.1107
+      ],
+      "short": "Začínajú Staromestské vianočné trhy na Hviezdoslavovom námestí (27. 11. – 23. 12. 2025).",
+      "image": "./assets/img/event10.jpg",
+      "url": "https://www.staremesto.sk/23189/staromestske-vianocne-trhy",
+      "long": "V stánkoch nájdete remeslá, vianočné delikatesy a pestrý program priamo v srdci Starého Mesta. Po 26. 12. pokračuje vianočná nálada až do 6. 1. 2026.",
+      "organizer": "Mestská časť Bratislava-Staré Mesto",
+      "tags": [
+        "trhy",
+        "Vianoce",
+        "Staré Mesto"
+      ]
+    },
+    {
+      "id": "bhs-velky-tanecny-vecer-2025-11-14",
+      "title": "Bratislava Hot Serenaders – Veľký tanečný večer",
+      "type": "koncert",
+      "date": "2025-11-14",
+      "time": "19:00",
+      "place": "Stará tržnica, Námestie SNP 25",
+      "coords": [
+        48.1459,
+        17.1087
+      ],
+      "short": "Tanečný večer v štýle 20. a 30. rokov v starej tržnici so živým orchestrom.",
+      "image": "./assets/img/event11.jpg",
+      "url": "https://www.serenaders.sk/",
+      "long": "Veľký tanečný večer v bratislavskej Starej tržnici s orchestrom Bratislava Hot Serenaders – štýlový swing, foxtrot a valčíky v noblesnej atmosfére.",
+      "organizer": "Bratislava Hot Serenaders",
+      "tags": [
+        "swing",
+        "tanec",
+        "Stará tržnica"
+      ]
+    }
+  ]
+}

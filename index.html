@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="sk">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>City Culture – Interaktívny sprievodca</title>
+    <link rel="icon" href="./assets/favicon.png" />
+    <!-- AOS -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" referrerpolicy="no-referrer" />
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js" defer></script>
+    <link rel="stylesheet" href="./css/variables.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <script type="module" src="./js/components/EventCard.js"></script>
+    <script type="module" src="./js/app.js" defer></script>
+</head>
+<body class="page">
+<header class="header">
+    <div class="header__brand">City Culture</div>
+    <nav class="nav" aria-label="Hlavná navigácia">
+        <a class="nav__link" href="index.html"><i class="fa-solid fa-house"></i> Domov</a>
+        <a class="nav__link" href="map.html"><i class="fa-solid fa-map-location-dot"></i> Mapa</a>
+        <a class="nav__link" href="my-events.html"><i class="fa-regular fa-star"></i> Moje akcie</a>
+        <a class="nav__link" href="#contact"><i class="fa-solid fa-envelope"></i> Napíšte nám</a>
+    </nav>
+    <div class="header__date" id="currentDate" aria-live="polite"></div>
+</header>
+
+<main class="main">
+    <section class="filters" aria-labelledby="filters-title">
+        <h2 class="visually-hidden" id="filters-title">Filtrovanie a vyhľadávanie</h2>
+        <div class="filters__row">
+            <label class="filters__item">
+                <span class="filters__label">Typ</span>
+                <select id="typeSelect" class="filters__control">
+                    <option value="">Všetko</option>
+                    <option value="koncert">Koncerty</option>
+                    <option value="vystava">Výstavy</option>
+                    <option value="divadlo">Divadlá</option>
+                    <option value="festival">Festivaly</option>
+                </select>
+            </label>
+            <label class="filters__item filters__item--grow">
+                <span class="filters__label">Hľadať podľa názvu alebo miesta</span>
+                <input id="searchInput" class="filters__control" type="search" placeholder="Názov alebo miesto..." />
+            </label>
+        </div>
+        <div class="filters__empty" id="emptyState" hidden>
+            <i class="fa-regular fa-face-smile"></i>
+            Žiadne podujatia nenašli. Skúste upraviť filter.
+        </div>
+    </section>
+
+    <section class="event-list" aria-labelledby="events-title">
+        <h2 class="section-title" id="events-title">Aktuálne kultúrne akcie</h2>
+        <div class="event-list__grid" id="eventsGrid"></div>
+    </section>
+
+    <section class="stats" id="stats" aria-labelledby="stats-title">
+        <h2 class="section-title" id="stats-title">Štatistiky kultúry</h2>
+        <div class="stats__controls">
+            <label>Od: <input type="date" id="fromDate"></label>
+            <label>Do: <input type="date" id="toDate"></label>
+            <button id="btnExportCSV" class="btn"><i class="fa-solid fa-file-arrow-down"></i> Export CSV</button>
+            <button id="btnExportPNG" class="btn"><i class="fa-solid fa-image"></i> Export grafu (PNG)</button>
+        </div>
+        <canvas id="statsChart" width="400" height="220" aria-label="Prehľad počtu akcií podľa typu" role="img"></canvas>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+        <h2 class="section-title" id="contact-title">Napíšte nám</h2>
+        <form id="contactForm" class="contact__form" novalidate method="POST" action="https://form2mail.iolab.sk/form2mail.php" enctype="multipart/form-data" autocomplete="off" data-native-submit="true">
+            <input type="hidden" name="apikey" value="f2804e9dee0d5ba2d78183b193de605b">
+            <input type="hidden" name="from" value="xshudiehov@stuba.sk">
+            <input type="hidden" name="sender" value="Vladyslav Shudiehov">
+            <input type="hidden" name="to" value="shudegov1902@gmail.com">
+            <input type="hidden" name="subject" value="City Culture – kontaktný formulár">
+            <input type="hidden" name="redirectOk" value="https://www.stuba.sk">
+            <input type="hidden" name="redirectFalse" value="https://example.com">
+
+            <label class="contact__field">
+                <span>Meno *</span>
+                <input type="text" name="name" required minlength="2" />
+            </label>
+            <label class="contact__field">
+                <span>E-mail *</span>
+                <input type="email" name="email" required />
+            </label>
+            <label class="contact__field contact__field--wide">
+                <span>Správa *</span>
+                <textarea name="message" required minlength="10"></textarea>
+            </label>
+            <button class="btn" type="submit"><i class="fa-regular fa-paper-plane"></i> Odoslať</button>
+            <p id="contactError" class="contact__error" role="alert" hidden>Oops! Nepodarilo sa odoslať. Skúste znova neskôr.</p>
+            <p id="contactSuccess" class="contact__success" role="status" hidden>
+                Ďakujeme! Vaša správa bola úspešne odoslaná.
+            </p>
+        </form>
+    </section>
+</main>
+
+<footer class="footer">© <span id="year"></span> City Culture</footer>
+
+<!-- AOS -->
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js" defer></script>
+</body>
+</html>

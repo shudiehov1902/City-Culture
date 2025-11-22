@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>City Culture – Moje akcie</title>
+  <link rel="stylesheet" href="./css/variables.css" />
+  <link rel="stylesheet" href="./css/style.css" />
+  <script type="module" src="./js/components/EventCard.js"></script>
+  <script type="module" src="./js/my-events.js" defer></script>
+</head>
+<body class="page">
+  <header class="header">
+    <div class="header__brand">City Culture</div>
+    <nav class="nav" aria-label="Hlavná navigácia">
+      <a class="nav__link" href="index.html">Domov</a>
+      <a class="nav__link" href="map.html">Mapa</a>
+      <a class="nav__link nav__link--active" href="my-events.html">Moje akcie</a>
+    </nav>
+  </header>
+  <main class="main">
+    <section class="event-list" aria-labelledby="fav-title">
+      <h2 class="section-title" id="fav-title">Moje akcie</h2>
+      <div class="event-list__grid" id="favGrid"></div>
+      <p id="favEmpty" class="filters__empty" hidden>Nemáte žiadne obľúbené akcie.</p>
+    </section>
+  </main>
+  <footer class="footer">© <span id="year"></span> City Culture</footer>
+</body>
+</html>
